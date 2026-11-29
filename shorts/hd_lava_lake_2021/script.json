@@ -1,0 +1,112 @@
+{
+ "voice": "en_US-ryan-high",
+ "music": "music/incompetech_Sovereign.mp3",
+ "dark": true,
+ "hook": {
+  "text": "A lake made of lava",
+  "red": 2
+ },
+ "lines": [
+  {
+   "vo": "December 2020. Halema\u02bbuma\u02bbu crater, Kilauea.",
+   "hl": [
+    "kilauea"
+   ],
+   "shots": [
+    {
+     "file": "lava_lake_2021",
+     "pos": 0.72
+    },
+    {
+     "file": "lava_lake_2021",
+     "pos": 0.76
+    }
+   ]
+  },
+  {
+   "vo": "The crater holds a lake of water.",
+   "hl": [
+    "water"
+   ],
+   "shots": [
+    {
+     "file": "lava_lake_2021",
+     "pos": 0.18
+    },
+    {
+     "file": "lava_lake_2021",
+     "pos": 0.26
+    }
+   ]
+  },
+  {
+   "vo": "Then lava breaks through and boils it away.",
+   "hl": [
+    "boils"
+   ],
+   "shots": [
+    {
+     "file": "lava_lake_2021",
+     "pos": 0.34
+    },
+    {
+     "card": {
+      "file": "lava_lake_2021",
+      "pos": 0.42,
+      "big": "WATER",
+      "small": "\u2192 LAVA LAKE"
+     }
+    }
+   ],
+   "label": "Then..."
+  },
+  {
+   "vo": "Weeks later, a lake of molten rock fills the crater.",
+   "hl": [
+    "molten"
+   ],
+   "shots": [
+    {
+     "file": "lava_lake_2021",
+     "pos": 0.5
+    },
+    {
+     "file": "lava_lake_2021",
+     "pos": 0.58
+    }
+   ]
+  },
+  {
+   "vo": "Lava pours in from the vents on its west side.",
+   "hl": [
+    "vents"
+   ],
+   "shots": [
+    {
+     "file": "lava_lake_2021",
+     "pos": 0.66
+    },
+    {
+     "file": "lava_lake_2021",
+     "pos": 0.74
+    }
+   ]
+  },
+  {
+   "vo": "Glowing cracks swirl across its surface.",
+   "hl": [
+    "swirl"
+   ],
+   "shots": [
+    {
+     "file": "lava_lake_2021",
+     "pos": 0.82
+    },
+    {
+     "file": "lava_lake_2021",
+     "pos": 0.9
+    }
+   ]
+  }
+ ]
+}

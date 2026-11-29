@@ -1254,6 +1254,26 @@
   ]
  },
  {
+  "footage": "lava_lake_2021",
+  "dir": "footage/hd",
+  "dvids_id": "https://www.usgs.gov/media/videos/halemaumau-lava-lake-aerial-views-jan-7-2021 ; https://www.usgs.gov/media/videos/eruption-and-lava-lake-halemaumau-jan-1-2021 ; https://www.usgs.gov/media/videos/halemaumau-switch-water-lake-lava-lake-thermal",
+  "title": "Halema\u02bbuma\u02bbu lava lake, January 2021",
+  "event": [
+   "jan-20",
+   [
+    "halema"
+   ]
+  ],
+  "tier": "hd",
+  "shorts": [
+   {
+    "name": "hd_lava_lake_2021",
+    "hook": "A lake made of lava",
+    "rendered": true
+   }
+  ]
+ },
+ {
   "footage": "lava_scientists",
   "dir": "footage/hd",
   "dvids_id": "https://www.usgs.gov/media/videos/halemaumau-eruption-sampling-june-7-2023 ; https://www.usgs.gov/media/videos/august-25-2026-sampling-a-discontinuous-lava-flow-episode-54-kilauea-summit",

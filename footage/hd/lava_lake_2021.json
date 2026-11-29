@@ -1,0 +1,21 @@
+{
+ "source": "USGS (public domain)",
+ "page": "https://www.usgs.gov/media/videos/halemaumau-lava-lake-aerial-views-jan-7-2021 ; https://www.usgs.gov/media/videos/eruption-and-lava-lake-halemaumau-jan-1-2021 ; https://www.usgs.gov/media/videos/halemaumau-switch-water-lake-lava-lake-thermal",
+ "file": "edit",
+ "title": "Halema\u02bbuma\u02bbu lava lake, January 2021",
+ "credit": "USGS Hawaiian Volcano Observatory",
+ "description": "A helicopter overflight at approximately 10:30 a.m. HST provided views of the ongoing eruption within Halema\u2018uma\u2018u crater. Video is shown at 3 x speed. HVO geologists noted that the dome fountain, which had been persistent near the base of the west vent area, had subsided and was no longer present. Lava continues to enter the lake at the base of the west vents. Visual and thermal imagery collected during the overflight are used to map the ongoing activity.\n\nVideos of the eruption and lava lake in Halema\u2018uma\u2018u on January 1, 2021. Clip 1: Halema\u2018uma\u2018u west vents and lava entering the lava lake at approximately 5:30 p.m. HST. Clip 2: Telephoto view of lava from Halema\u2018uma\u2018u west vents entering the lava lake at approximately 5 p.m. HST. Clip 3: The lava lake overflows onto a lower edge along the north margin at approximately 3:30 p.m. HST. Visit U.S. Geological Survey Hawaiian Volcano Observatory .\n\nContext (USGS thermal timelapse, Dec 20-24, 2020): During the initial phase of lava appearing in the crater, a large steam plume is generated as lava interacts with and boils off the water lake.",
+ "note": "USGS public domain; credit USGS.",
+ "compose": [
+  [
+   "usgs:https://www.usgs.gov/media/videos/halemaumau-lava-lake-aerial-views-jan-7-2021",
+   9,
+   90
+  ],
+  [
+   "usgs:https://www.usgs.gov/media/videos/eruption-and-lava-lake-halemaumau-jan-1-2021",
+   9,
+   100
+  ]
+ ]
+}
